@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-# ============================================================================
-# DISASTER RESPONSE SIMULATION - WITH TOOLTIPS
-# ============================================================================
-
 import pygame
 import sys
 import config
